@@ -1,0 +1,9 @@
+{
+  "name": "MediSense",
+  "description": "A complete mobile-first healthcare application prototype for rural and semi-urban users, featuring AI symptom checking, multilingual support, emergency SOS, and telemedicine.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
