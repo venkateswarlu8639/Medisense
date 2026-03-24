@@ -1,20 +1,60 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🏥 MediSense
 
-# Run and deploy your AI Studio app
+## 📌 Overview
 
-This contains everything you need to run your app locally.
+MediSense is a smart healthcare application designed to provide quick and accessible medical support. It focuses on helping users, especially in rural and semi-urban areas, with features like emergency services, symptom checking, and multilingual assistance.
 
-View your app in AI Studio: https://ai.studio/apps/f290747f-f5eb-471b-a6f5-0daeafd67f44
+---
 
-## Run Locally
+## 🚀 Features
 
-**Prerequisites:**  Node.js
+* 🔐 User Authentication (Login & Signup)
+* 🏠 Dashboard with health tips
+* 🤖 AI Assistant (text & voice support)
+* 🩺 Symptom Checker with severity levels
+* 🏥 Nearby Hospitals with Google Maps directions
+* 🚨 Emergency SOS (ambulance call & alerts)
+* 💊 Medicine Reminder
+* 👤 User Profile & Health Data
+* 🌍 Multilingual Support (English, Telugu, Hindi)
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 🛠️ Tech Stack
+
+* Frontend: React
+* Backend: Node.js / Python
+* APIs: REST APIs
+* Maps: Google Maps
+
+---
+
+## ⚙️ How to Run
+
+```bash id="z7xk4s"
+git clone https://github.com/venkateswarlu8639/Medisense.git
+cd Medisense
+npm install
+npm run dev
+```
+
+---
+
+## 🎯 Objective
+
+To build a simple, fast, and accessible healthcare solution with emergency response and AI support.
+
+---
+
+## 👩‍💻 Team Members
+
+* Meriga TejaAnand
+* Eddula Venkateswarlu
+* Chennuru ThulasiRamReddy
+* patnam VenkataSiva
+
+---
+
+## 📌 Note
+
+This project was developed as part of a hackathon to solve real-world healthcare accessibility problems.
